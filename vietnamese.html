@@ -9,180 +9,438 @@
     <title>Vietnamese Food Explorer | Huyen Trinh Tran</title>
 
     <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        .pt { max-width: var(--container); margin: auto; padding: 42px 30px var(--section-space); }
-        .pt-intro { margin-bottom: 26px; }
-        .pt-intro h1 { color: var(--navy); font-size: 40px; line-height: 1.2; margin: 0 0 6px; }
-        .pt-intro > p:last-child { color: var(--muted); font-size: 16px; }
-        .pt-intro .back-link { display: table; }
-        .project-category { color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: 1.8px; margin-bottom: 9px; }
-        .pt-gallery { background: var(--white); border-radius: 12px; padding: 16px; box-shadow: 0 8px 25px rgba(23, 43, 77, 0.07); }
-        .pt-stage { position: relative; background: var(--light-blue); border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9; }
-        .pt-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
-        .pt-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--navy); color: var(--white); font-size: 24px; cursor: pointer; transition: background-color 0.3s; }
-        .pt-nav:hover { background: var(--blue); }
-        .pt-prev { left: 12px; }
-        .pt-next { right: 12px; }
-        .pt-count { text-align: right; margin: 8px 0; font-size: 12px; font-weight: 600; color: var(--muted); }
-        .pt-thumbs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
-        .pt-thumbs button { padding: 0; border: 2px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--light-blue); cursor: pointer; aspect-ratio: 16 / 10; opacity: 0.65; }
-        .pt-thumbs button:hover { opacity: 1; }
-        .pt-thumbs button[aria-current="true"] { border-color: var(--blue); opacity: 1; }
-        .pt-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .pt-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; margin-top: 28px; }
-        .pt-main { background: var(--white); border-radius: 10px; padding: 30px; box-shadow: 0 3px 12px rgba(23, 43, 77, 0.05); }
-        .pt-main section + section { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border); }
-        .pt-main h2 { color: var(--navy); font-size: 22px; margin-bottom: 12px; }
-        .pt-main p, .pt-main li { color: var(--muted); font-size: 14px; line-height: 1.8; }
-        .pt-main p + p { margin-top: 12px; }
-        .pt-main ul { padding-left: 20px; }
-        .pt-main li { margin-bottom: 6px; }
-        .pt-main strong { color: var(--navy); }
-        .pt-side { align-self: start; position: sticky; top: 84px; background: var(--light-blue); border-left: 4px solid var(--blue); border-radius: 10px; padding: var(--card-padding); }
-        .pt-side h3 { color: var(--navy); font-size: 16px; margin-bottom: 10px; }
-        .pt-side p { color: #52647C; font-size: 13px; margin-bottom: 20px; }
-        .pt-side p:last-child { margin-bottom: 0; }
-        .pt-side .skill-tags { margin-bottom: 20px; }
-        .pt-side .skill-tags span { background: var(--white); }
-        @media (max-width: 800px) {
-            .pt { padding: 35px 20px 40px; }
-            .pt-intro h1 { font-size: 32px; }
-            .pt-body { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-            .pt-main { padding: 22px; }
-            .pt-side { position: static; }
-            .pt-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-            .pt-gallery { padding: 10px; }
-        }
-    </style>
 </head>
 
-<body>
+<body class="pontello-page">
+
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <a href="index.html" class="logo">HT.</a>
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <a href="contact.html" class="nav-contact">Let's Talk <span>↗</span></a>
         </nav>
     </header>
 
     <main class="pt">
 
-        <div class="pt-intro">
-            <a href="projects.html" class="back-link">← Back to Projects</a>
-            <p class="project-category">WEB APPLICATION</p>
-            <h1>Vietnamese Food Explorer</h1>
-            <p>A Blazor WebAssembly Application with a .NET RESTful API</p>
-        </div>
+        <!-- Project Introduction -->
+        <section class="pt-intro">
 
-        <!-- Gallery: 7 images -->
-        <section class="pt-gallery" aria-label="Project screenshots">
-            <figure class="pt-stage">
-                <img id="pt-main-image" src="images/Vn_main.png" alt="Vietnamese Food Explorer - Mainpage">
-                <button type="button" class="pt-nav pt-prev" aria-label="Previous screenshot">‹</button>
-                <button type="button" class="pt-nav pt-next" aria-label="Next screenshot">›</button>
-            </figure>
-            <p class="pt-count" id="pt-count">1 / 6</p>
-            <div class="pt-thumbs">
-                <button type="button" aria-label="Show screenshot 1" aria-current="true">
-                    <img src="images/Vn_main.png" alt="Vietnamese Food Explorer - Mainpage">
-                </button>
-                <button type="button" aria-label="Show screenshot 2" aria-current="true">
-                    <img src="images/Vn_API.png" alt="Vietnamese Food Explorer API endpoints">
-                </button>
-                <button type="button" aria-label="Show screenshot 3">
-                    <img src="images/Vn_cooking.png" alt="Vietnamese Food Explorer cooking recipe">
-                </button>
-                <button type="button" aria-label="Show screenshot 4">
-                    <img src="images/Vn_details.png" alt="Vietnamese Food Explore details">
-                </button>
-                <button type="button" aria-label="Show screenshot 5">
-                    <img src="images/Vn_dish.png" alt="Vietnamese Food Explorer related dishes">
-                </button>
-                <button type="button" aria-label="Show screenshot 6">
-                    <img src="images/Vn_edit.png" alt="Vietnamese Food Explorer edit info">
-                </button>
+            <a href="projects.html" class="back-link">
+                <span>←</span> Back to Projects
+            </a>
+
+            <p class="project-category">WEB DEVELOPMENT · WEB APPLICATION</p>
+
+            <h1>Vietnamese Food <span>Explorer.</span></h1>
+
+            <p class="pt-subtitle">
+                Vietnamese Food Information Application
+                <span>·</span> Blazor WebAssembly &amp; .NET
+            </p>
+
+            <div class="pt-badges">
+                <span>Full-Stack Development</span>
+                <span>RESTful API Integration</span>
+                <span>CRUD Operations</span>
             </div>
+
         </section>
 
+        <!-- Project Gallery -->
+        <section class="pt-gallery" aria-label="Vietnamese Food Explorer screenshots">
+
+            <figure class="pt-stage">
+                <img
+                    id="pt-main-image"
+                    src="images/Vn_main.png"
+                    alt="Vietnamese Food Explorer main page"
+                >
+
+                <button
+                    type="button"
+                    class="pt-nav pt-prev"
+                    aria-label="Previous screenshot"
+                >‹</button>
+
+                <button
+                    type="button"
+                    class="pt-nav pt-next"
+                    aria-label="Next screenshot"
+                >›</button>
+            </figure>
+
+            <div class="pt-gallery-footer">
+                <p class="pt-count" id="pt-count">01 / 06</p>
+                <p class="pt-gallery-label">PROJECT SCREENSHOTS</p>
+            </div>
+
+            <div class="pt-thumbs">
+
+                <button type="button" aria-label="Show main page" aria-current="true">
+                    <img
+                        src="images/Vn_main.png"
+                        alt="Vietnamese Food Explorer main page"
+                    >
+                </button>
+
+                <button type="button" aria-label="Show API endpoints">
+                    <img
+                        src="images/Vn_API.png"
+                        alt="Vietnamese Food Explorer API endpoints"
+                    >
+                </button>
+
+                <button type="button" aria-label="Show cooking recipe">
+                    <img
+                        src="images/Vn_cooking.png"
+                        alt="Vietnamese Food Explorer cooking recipe"
+                    >
+                </button>
+
+                <button type="button" aria-label="Show dish details">
+                    <img
+                        src="images/Vn_details.png"
+                        alt="Vietnamese Food Explorer dish details"
+                    >
+                </button>
+
+                <button type="button" aria-label="Show related dishes">
+                    <img
+                        src="images/Vn_dish.png"
+                        alt="Vietnamese Food Explorer related dishes"
+                    >
+                </button>
+
+                <button type="button" aria-label="Show edit information">
+                    <img
+                        src="images/Vn_edit.png"
+                        alt="Vietnamese Food Explorer edit information"
+                    >
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Project Details -->
         <div class="pt-body">
 
             <div class="pt-main">
+
+                <!-- Overview -->
                 <section>
+                    <p class="pt-section-label">01 / OVERVIEW</p>
                     <h2>About the Project</h2>
-                    <p>Vietnamese Food Explorer is a Blazor WebAssembly application integrated with a .NET RESTful API to retrieve and display Vietnamese food information and images.</p>
+
+                    <p>
+                        Vietnamese Food Explorer is a Blazor WebAssembly
+                        application integrated with a .NET RESTful API.
+                        It allows users to explore Vietnamese food
+                        information, recipes, and images.
+                    </p>
+
+                    <p>
+                        The application connects the frontend with
+                        backend API endpoints and database functionality
+                        to retrieve and manage application data.
+                    </p>
                 </section>
+
+                <!-- Key Features -->
                 <section>
-                    <h2>Project Highlights</h2>
-                    <ul>
-                        <li><strong>Blazor WebAssembly Frontend:</strong> Developed an application that retrieves and displays Vietnamese food information and images.</li>
-                        <li><strong>RESTful API:</strong> Integrated the frontend with a .NET RESTful API.</li>
-                        <li><strong>CRUD Operations:</strong> Implemented CRUD operations and API endpoints to support communication between the frontend, backend, and database.</li>
-                        <li><strong>Database Integration:</strong> Applied database integration and data-handling techniques to support application functionality.</li>
-                    </ul>
+                    <p class="pt-section-label">02 / KEY FEATURES</p>
+                    <h2>Application Highlights</h2>
+
+                    <div class="pt-role">
+                        <div class="pt-role-number">01</div>
+                        <div>
+                            <h3>Blazor WebAssembly Frontend</h3>
+                            <ul>
+                                <li>
+                                    Developed a web interface to display
+                                    Vietnamese food information and images.
+                                </li>
+                                <li>
+                                    Organized application content to make
+                                    food information easier to explore.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-role">
+                        <div class="pt-role-number">02</div>
+                        <div>
+                            <h3>RESTful API Integration</h3>
+                            <ul>
+                                <li>
+                                    Connected the Blazor frontend to a
+                                    .NET RESTful API.
+                                </li>
+                                <li>
+                                    Used API endpoints to retrieve and
+                                    manage application data.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-role">
+                        <div class="pt-role-number">03</div>
+                        <div>
+                            <h3>CRUD Operations</h3>
+                            <ul>
+                                <li>
+                                    Implemented Create, Read, Update,
+                                    and Delete operations.
+                                </li>
+                                <li>
+                                    Supported application data management
+                                    through API communication.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="pt-role">
+                        <div class="pt-role-number">04</div>
+                        <div>
+                            <h3>Database Integration</h3>
+                            <ul>
+                                <li>
+                                    Connected application functionality
+                                    with database operations.
+                                </li>
+                                <li>
+                                    Practiced handling data between
+                                    the frontend, backend, and database.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
                 </section>
+
+                <!-- Technical Overview -->
                 <section>
-                    <h2>Skills &amp; Learning Outcomes</h2>
-                    <p>Through this project, I practiced connecting a frontend, a backend API, and a database. I implemented CRUD operations and API endpoints, and applied data-handling techniques.</p>
+                    <p class="pt-section-label">03 / TECHNOLOGY</p>
+                    <h2>Technical Overview</h2>
+
+                    <p>
+                        The application uses Blazor WebAssembly for
+                        the frontend and a .NET RESTful API for
+                        backend communication. API endpoints support
+                        data retrieval and CRUD operations, while
+                        database integration provides data storage
+                        and management.
+                    </p>
+
+                    <div class="pt-tech-list">
+                        <div>
+                            <span>Frontend Framework</span>
+                            <strong>Blazor WebAssembly</strong>
+                        </div>
+                        <div>
+                            <span>Backend Framework</span>
+                            <strong>.NET</strong>
+                        </div>
+                        <div>
+                            <span>API Architecture</span>
+                            <strong>RESTful API</strong>
+                        </div>
+                        <div>
+                            <span>Application Operations</span>
+                            <strong>CRUD</strong>
+                        </div>
+                        <div>
+                            <span>Data Management</span>
+                            <strong>Database Integration</strong>
+                        </div>
+                    </div>
                 </section>
+
+                <!-- Learning Outcomes -->
                 <section>
-                    <h2>Why I Chose This Project</h2>
-                    <p>I chose this project to practice full-stack development with .NET while presenting information and images about Vietnamese food.</p>
+                    <p class="pt-section-label">04 / EXPERIENCE</p>
+                    <h2>Challenges &amp; Learning Outcomes</h2>
+
+                    <p>
+                        Through this project, I improved my understanding
+                        of full-stack development using .NET technologies.
+                        I practiced connecting a frontend application
+                        with backend services through RESTful APIs.
+                    </p>
+
+                    <p>
+                        I also gained practical experience implementing
+                        CRUD operations, working with API endpoints,
+                        and handling data between different application
+                        layers.
+                    </p>
+
+                    <p>
+                        Overall, this project strengthened my knowledge
+                        of web application development and the interaction
+                        between frontend interfaces, backend services,
+                        and databases.
+                    </p>
                 </section>
+
             </div>
 
+            <!-- Sidebar -->
             <aside class="pt-side">
-                <h3>Technologies Used</h3>
-                <div class="skill-tags">
-                    <span>Blazor WebAssembly</span>
-                    <span>.NET</span>
-                    <span>RESTful API</span>
-                    <span>Database</span>
+
+                <div class="pt-side-heading">
+                    <span class="pt-side-dot"></span>
+                    PROJECT DETAILS
                 </div>
-                <h3>Primary Skills</h3>
-                <p>Blazor WebAssembly, .NET, RESTful API Development, CRUD Operations</p>
-                <h3>Secondary Skills</h3>
-                <p>Database Integration, Data Handling</p>
+
+                <div class="pt-side-group">
+                    <h3>Project Type</h3>
+                    <p>Web Application</p>
+                </div>
+
+                <div class="pt-side-group">
+                    <h3>Project</h3>
+                    <p>Vietnamese Food Information Application</p>
+                </div>
+
+                <div class="pt-side-group">
+                    <h3>Architecture</h3>
+                    <p>
+                        Blazor WebAssembly<br>
+                        .NET RESTful API
+                    </p>
+                </div>
+
+                <div class="pt-side-divider"></div>
+
+                <div class="pt-side-group">
+                    <h3>Technologies Used</h3>
+
+                    <div class="skill-tags">
+                        <span>Blazor WebAssembly</span>
+                        <span>.NET</span>
+                        <span>RESTful API</span>
+                        <span>CRUD</span>
+                        <span>Database</span>
+                    </div>
+                </div>
+
+                <div class="pt-side-divider"></div>
+
+                <div class="pt-side-group">
+                    <h3>Key Areas</h3>
+                    <p>
+                        Frontend Development<br>
+                        Backend Integration<br>
+                        RESTful API Development<br>
+                        CRUD Operations<br>
+                        Database Integration<br>
+                        Data Handling
+                    </p>
+                </div>
+
+                <a href="projects.html" class="pt-side-back">
+                    Explore Other Projects <span>↗</span>
+                </a>
+
             </aside>
 
         </div>
 
+        <!-- Closing CTA -->
+        <section class="pt-closing">
+            <p class="pt-section-label">WHAT'S NEXT?</p>
+            <h2>Interested in what I can build next?</h2>
+            <p>Explore more projects or get in touch to discuss opportunities.</p>
+
+            <div class="pt-closing-actions">
+                <a href="projects.html" class="pt-button-primary">
+                    More Projects <span>↗</span>
+                </a>
+                <a href="contact.html" class="pt-button-secondary">
+                    Contact Me
+                </a>
+            </div>
+        </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <p>&copy; 2026 Huyen Trinh Tran. All rights reserved.</p>
     </footer>
 
     <script src="js/script.js"></script>
 
+    <!-- Gallery Functionality -->
     <script>
         (function () {
+
             const image = document.getElementById("pt-main-image");
             const count = document.getElementById("pt-count");
             const thumbs = document.querySelectorAll(".pt-thumbs button");
+
+            const previousButton = document.querySelector(".pt-prev");
+            const nextButton = document.querySelector(".pt-next");
+
             let current = 0;
 
             function show(index) {
+
                 current = (index + thumbs.length) % thumbs.length;
-                const thumb = thumbs[current].querySelector("img");
-                image.src = thumb.getAttribute("src");
-                image.alt = thumb.alt;
-                count.textContent = (current + 1) + " / " + thumbs.length;
-                thumbs.forEach((t, i) => t.setAttribute("aria-current", i === current));
+
+                const thumbImage = thumbs[current].querySelector("img");
+
+                image.src = thumbImage.getAttribute("src");
+                image.alt = thumbImage.alt;
+
+                count.textContent =
+                    String(current + 1).padStart(2, "0") +
+                    " / " +
+                    String(thumbs.length).padStart(2, "0");
+
+                thumbs.forEach((thumb, i) => {
+                    thumb.setAttribute(
+                        "aria-current",
+                        i === current ? "true" : "false"
+                    );
+                });
             }
 
-            thumbs.forEach((t, i) => t.addEventListener("click", () => show(i)));
-            document.querySelector(".pt-prev").addEventListener("click", () => show(current - 1));
-            document.querySelector(".pt-next").addEventListener("click", () => show(current + 1));
+            thumbs.forEach((thumb, index) => {
+                thumb.addEventListener("click", () => {
+                    show(index);
+                });
+            });
+
+            previousButton.addEventListener("click", () => {
+                show(current - 1);
+            });
+
+            nextButton.addEventListener("click", () => {
+                show(current + 1);
+            });
+
             show(0);
+
         })();
     </script>
 

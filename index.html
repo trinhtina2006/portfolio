@@ -6,18 +6,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+        content="Portfolio of Huyen Trinh Tran, a Website and Software Developer.">
+
     <title>Huyen Trinh Tran | Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="home-page">
+
+    <!-- Background Effects -->
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
 
-            <a href="index.html" class="logo">HT.</a>
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="index.html" class="active">Home</a></li>
@@ -27,61 +37,135 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
+            <a href="contact.html" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
+
         </nav>
     </header>
 
-    <!-- Home Section -->
+    <!-- Main -->
     <main>
 
         <section class="hero">
 
+            <!-- Hero Content -->
             <div class="hero-content">
 
-                <p class="hero-label">WELCOME TO MY PORTFOLIO</p>
+                <div class="availability">
+                    <span class="availability-dot"></span>
+                    SOFTWARE DEVELOPMENT PORTFOLIO
+                </div>
+
+                <p class="hero-intro">HELLO, WORLD. I'M</p>
 
                 <h1>
-                    Hi, I'm <span>Huyen Trinh Tran</span>
+                    Huyen Trinh
+                    <span class="name-highlight">Tran<span class="period">.</span></span>
                 </h1>
 
                 <h2>
-                    Website & Software Developer
+                    Building digital experiences
+                    <span>with code & creativity.</span>
                 </h2>
 
                 <p class="hero-description">
-                    I am passionate about building functional,
-                    user-friendly web applications and software solutions.
-                    With experience in C#, .NET, Java, and database
-                    development, I enjoy turning ideas into practical
-                    applications through clean code and problem-solving.
+                    I develop functional, user-friendly web applications
+                    and software solutions. Passionate about C#, .NET,
+                    Java, and database development, I enjoy transforming
+                    ideas into practical digital products.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="projects.html" class="btn">
-                        Explore My Projects
+
+                    <a href="projects.html" class="btn btn-primary">
+                        Explore My Work
+                        <span>↗</span>
                     </a>
 
-                    <a href="contact.html" class="btn btn-outline">
+                    <a href="contact.html" class="btn btn-secondary">
                         Get In Touch
                     </a>
+
+                </div>
+
+                <!-- Technology Tags -->
+                <div class="tech-stack">
+                    <span>TECH STACK</span>
+                    <div class="tech-tags">
+                        <span>C#</span>
+                        <span>.NET</span>
+                        <span>Java</span>
+                        <span>SQL</span>
+                        <span>Python</span>
+                    </div>
                 </div>
 
             </div>
 
-            <div class="hero-card">
+            <!-- Visual Panel -->
+            <div class="hero-visual">
 
-                <div class="profile-circle">HT</div>
+                <div class="orbit orbit-outer"></div>
+                <div class="orbit orbit-inner"></div>
 
-                <h3>Huyen Trinh Tran</h3>
+                <div class="visual-glow"></div>
 
-                <p>Web & Application Developer</p>
+                <div class="profile-panel">
 
-                <div class="card-divider"></div>
+                    <div class="panel-header">
+                        <span>IDENTITY / 001</span>
+                        <span class="panel-status">
+                            <span></span> DEVELOPER
+                        </span>
+                    </div>
 
-                <p>Software Development</p>
-                <p>Web Applications</p>
-                <p>Database Management</p>
+                    <div class="profile-avatar">
+                        <span>HT</span>
+                        <div class="avatar-ring"></div>
+                    </div>
+
+                    <div class="profile-info">
+                        <p class="profile-label">SOFTWARE DEVELOPER</p>
+                        <h3>Huyen Trinh Tran</h3>
+                        <p class="profile-subtitle">
+                            Turning ideas into applications.
+                        </p>
+                    </div>
+
+                    <div class="panel-divider"></div>
+
+                    <div class="profile-details">
+                        <div>
+                            <span>01</span>
+                            <p>Web Development</p>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <p>Application Development</p>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <p>Database Solutions</p>
+                        </div>
+                    </div>
+
+                    <div class="panel-footer">
+                        <span>CREATIVE MINDSET</span>
+                        <span>TECHNICAL THINKING</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-symbol symbol-one">{"<>"}</div>
+                <div class="floating-symbol symbol-two">{ }</div>
+                <div class="floating-symbol symbol-three">01</div>
 
             </div>
+
+            <div class="hero-index">PORTFOLIO — 2026</div>
 
         </section>
 

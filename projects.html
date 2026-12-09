@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,175 +5,325 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+        content="Explore web development, software engineering, and data analytics projects by Huyen Trinh Tran.">
+
     <title>Projects | Huyen Trinh Tran</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="projects-page">
+
+    <!-- Background Effects -->
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
 
-            <a href="index.html" class="logo">HT.</a>
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <a href="contact.html" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
 
         </nav>
     </header>
 
     <main>
 
-        <!-- Page Banner -->
-        <section class="page-banner">
-            <h1>My Projects</h1>
-            <p>A showcase of my academic and technical work.</p>
+        <!-- Projects Hero -->
+        <section class="projects-hero">
+
+            <div class="projects-hero-content">
+
+                <div class="projects-eyebrow">
+                    <span></span>
+                    SELECTED WORK / 2026
+                </div>
+
+                <h1>
+                    Turning ideas
+                    <span>into reality.</span>
+                </h1>
+
+                <p>
+                    A collection of projects where I apply programming,
+                    problem-solving, and technical skills to build
+                    practical digital solutions.
+                </p>
+
+                <div class="projects-overview">
+
+                    <div>
+                        <span class="overview-number">04</span>
+                        <span class="overview-label">FEATURED PROJECTS</span>
+                    </div>
+
+                    <div>
+                        <span class="overview-number">03</span>
+                        <span class="overview-label">TECHNICAL DOMAINS</span>
+                    </div>
+
+                    <div>
+                        <span class="overview-number">∞</span>
+                        <span class="overview-label">LEARNING IN PROGRESS</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="projects-hero-index">
+                PROJECTS / 001
+            </div>
+
         </section>
 
         <!-- Project Gallery -->
-        <section class="project-gallery">
+        <section class="projects-section">
 
-            <!-- Project 1: Pontello -->
-            <article class="gallery-card">
+            <div class="projects-section-heading">
 
-                <a href="pontello.html" class="project-image">
-                    <img src="images/Pontello.png"
-                        alt="Pontello Import web application">
-                    <span class="image-overlay">View Project</span>
-                </a>
+                <div>
+                    <span class="section-number">01 / PORTFOLIO</span>
+                    <h2>Featured <span>projects.</span></h2>
+                </div>
 
-                <div class="gallery-content">
+                <p>
+                    Academic and personal projects that reflect
+                    my development journey.
+                </p>
 
-                    <p class="project-category">WEB APPLICATION</p>
+            </div>
 
-                    <h2>Pontello Import</h2>
+            <div class="projects-grid">
 
-                    <p class="gallery-description">
-                        A web application developed to manage
-                        business information and application data.
-                    </p>
+                <!-- Project 1: Pontello -->
+                <article class="project-card">
 
-                    <div class="skill-tags">
-                        <span>C#</span>
-                        <span>ASP.NET MVC</span>
-                        <span>SQLite</span>
-                    </div>
+                    <a href="pontello.html" class="project-card-image">
 
-                    <a href="pontello.html" class="project-link">
-                        Explore Project →
+                        <img src="images/Pontello.png"
+                            alt="Pontello Import web application">
+
+                        <span class="project-image-overlay">
+                            Explore Project <span>↗</span>
+                        </span>
+
+                        <span class="project-card-number">01</span>
+
                     </a>
 
-                </div>
-            </article>
+                    <div class="project-card-content">
 
+                        <div class="project-card-meta">
+                            <span>WEB APPLICATION</span>
+                            <span>01 / 04</span>
+                        </div>
 
-            <!-- Project 2: Vietnamese Dishes -->
-            <article class="gallery-card">
+                        <h3>Pontello Import</h3>
 
-                <a href="vietnamese.html" class="project-image">
-                    <img src="images/Vn_main.png"
-                        alt="Vietnamese Dishes application">
-                    <span class="image-overlay">View Project</span>
-                </a>
+                        <p>
+                            A business-oriented web application designed
+                            to manage products, orders, purchasing,
+                            and application data.
+                        </p>
 
-                <div class="gallery-content">
+                        <div class="project-technologies">
+                            <span>C#</span>
+                            <span>ASP.NET MVC</span>
+                            <span>SQLite</span>
+                        </div>
 
-                    <p class="project-category">API & WEB DEVELOPMENT</p>
+                        <a href="pontello.html" class="project-explore">
+                            Explore Project
+                            <span>↗</span>
+                        </a>
 
-                    <h2>Vietnamese Dishes</h2>
-
-                    <p class="gallery-description">
-                        An application that displays Vietnamese food
-                        information using an API and a Blazor interface.
-                    </p>
-
-                    <div class="skill-tags">
-                        <span>C#</span>
-                        <span>Web API</span>
-                        <span>Blazor</span>
                     </div>
 
-                    <a href="vietnamese.html" class="project-link">
-                        Explore Project →
+                </article>
+
+                <!-- Project 2: Vietnamese Dishes -->
+                <article class="project-card">
+
+                    <a href="vietnamese.html" class="project-card-image">
+
+                        <img src="images/Vn_main.png"
+                            alt="Vietnamese Dishes application">
+
+                        <span class="project-image-overlay">
+                            Explore Project <span>↗</span>
+                        </span>
+
+                        <span class="project-card-number">02</span>
+
                     </a>
 
-                </div>
-            </article>
+                    <div class="project-card-content">
 
+                        <div class="project-card-meta">
+                            <span>API & WEB DEVELOPMENT</span>
+                            <span>02 / 04</span>
+                        </div>
 
-            <!-- Project 3: Power BI -->
-            <article class="gallery-card">
+                        <h3>Vietnamese Dishes</h3>
 
-                <a href="powerbi.html" class="project-image">
-                    <img src="images/Contoso_main.png"
-                        alt="Power BI retail analytics dashboard">
-                    <span class="image-overlay">View Project</span>
-                </a>
+                        <p>
+                            An application that retrieves and displays
+                            Vietnamese food information through an API
+                            and an interactive Blazor interface.
+                        </p>
 
-                <div class="gallery-content">
+                        <div class="project-technologies">
+                            <span>C#</span>
+                            <span>Web API</span>
+                            <span>Blazor</span>
+                        </div>
 
-                    <p class="project-category">DATA ANALYTICS</p>
+                        <a href="vietnamese.html" class="project-explore">
+                            Explore Project
+                            <span>↗</span>
+                        </a>
 
-                    <h2>Power BI Dashboard</h2>
-
-                    <p class="gallery-description">
-                        A retail analytics dashboard exploring
-                        sales performance and profitability.
-                    </p>
-
-                    <div class="skill-tags">
-                        <span>Power BI</span>
-                        <span>DAX</span>
-                        <span>SQL Server</span>
                     </div>
 
-                    <a href="powerbi.html" class="project-link">
-                        Explore Project →
+                </article>
+
+                <!-- Project 3: Power BI -->
+                <article class="project-card">
+
+                    <a href="powerbi.html" class="project-card-image">
+
+                        <img src="images/Contoso_main.png"
+                            alt="Power BI retail analytics dashboard">
+
+                        <span class="project-image-overlay">
+                            Explore Project <span>↗</span>
+                        </span>
+
+                        <span class="project-card-number">03</span>
+
                     </a>
 
-                </div>
-            </article>
+                    <div class="project-card-content">
 
+                        <div class="project-card-meta">
+                            <span>DATA ANALYTICS</span>
+                            <span>03 / 04</span>
+                        </div>
 
-            <!-- Project 4: Wealthwise -->
-            <article class="gallery-card">
+                        <h3>Power BI Dashboard</h3>
 
-                <a href="wealthwise.html" class="project-image">
-                    <img src="images/Wealth_main.png"
-                        alt="Wealthwise personal finance application">
-                    <span class="image-overlay">View Project</span>
-                </a>
+                        <p>
+                            A retail analytics dashboard exploring
+                            sales performance, business trends,
+                            and profitability.
+                        </p>
 
-                <div class="gallery-content">
+                        <div class="project-technologies">
+                            <span>Power BI</span>
+                            <span>DAX</span>
+                            <span>SQL Server</span>
+                        </div>
 
-                    <p class="project-category">DESKTOP APPLICATION</p>
+                        <a href="powerbi.html" class="project-explore">
+                            Explore Project
+                            <span>↗</span>
+                        </a>
 
-                    <h2>Wealthwise</h2>
-
-                    <p class="gallery-description">
-                        A personal finance application for managing
-                        income, expenses, transactions, and budgets.
-                    </p>
-
-                    <div class="skill-tags">
-                        <span>Java</span>
-                        <span>OOP</span>
-                        <span>Java Swing</span>
                     </div>
 
-                    <a href="wealthwise.html" class="project-link">
-                        Explore Project →
+                </article>
+
+                <!-- Project 4: Wealthwise -->
+                <article class="project-card">
+
+                    <a href="wealthwise.html" class="project-card-image">
+
+                        <img src="images/Wealth_main.png"
+                            alt="Wealthwise personal finance application">
+
+                        <span class="project-image-overlay">
+                            Explore Project <span>↗</span>
+                        </span>
+
+                        <span class="project-card-number">04</span>
+
                     </a>
 
-                </div>
-            </article>
+                    <div class="project-card-content">
+
+                        <div class="project-card-meta">
+                            <span>DESKTOP APPLICATION</span>
+                            <span>04 / 04</span>
+                        </div>
+
+                        <h3>Wealthwise</h3>
+
+                        <p>
+                            A personal finance application for tracking
+                            income, expenses, transactions,
+                            and personal budgets.
+                        </p>
+
+                        <div class="project-technologies">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>Java Swing</span>
+                        </div>
+
+                        <a href="wealthwise.html" class="project-explore">
+                            Explore Project
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Closing Section -->
+        <section class="projects-closing">
+
+            <div class="projects-closing-content">
+
+                <span class="section-number">02 / KEEP EXPLORING</span>
+
+                <h2>
+                    Every project is
+                    <span>another step forward.</span>
+                </h2>
+
+                <p>
+                    I am always exploring new technologies,
+                    improving my skills, and looking for opportunities
+                    to build something meaningful.
+                </p>
+
+                <a href="contact.html" class="btn btn-primary">
+                    Let's Connect <span>↗</span>
+                </a>
+
+            </div>
+
         </section>
 
     </main>

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,142 +6,354 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+        content="Learn more about Huyen Trinh Tran, a Website and Software Developer.">
+
     <title>About Me | Huyen Trinh Tran</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <style>
-        .ab-hero { background: linear-gradient(135deg, var(--navy), var(--blue)); color: var(--white); text-align: center; padding: 84px 20px; }
-        .ab-hero h1 { font-size: 44px; line-height: 1.2; }
-        .ab-hero p { font-size: 18px; opacity: 0.9; margin-top: 8px; }
-        .ab-section { max-width: 960px; margin: auto; padding: 56px 24px; }
-        .ab-section h2 { color: var(--navy); font-size: 28px; margin-bottom: 16px; }
-        .ab-bio { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 44px; align-items: center; }
-        .ab-photo { width: 220px; height: 220px; border-radius: 50%; background: var(--light-blue); color: var(--navy); display: flex; align-items: center; justify-content: center; font-size: 52px; font-weight: 700; position: relative; overflow: hidden; }
-        .ab-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-        .ab-bio p { color: var(--muted); font-size: 15px; line-height: 1.8; }
-        .ab-bio p + p { margin-top: 12px; }
-        .ab-band { background: var(--white); }
-        .ab-values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; text-align: center; }
-        .ab-values h3 { color: var(--navy); font-size: 18px; margin-bottom: 6px; }
-        .ab-values p { color: var(--muted); font-size: 14px; }
-        .ab-title { text-align: center; }
-        .ab-skills { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; list-style: none; margin-top: 24px; }
-        .ab-skills li { display: flex; flex-direction: column; align-items: center; gap: 10px; background: var(--white); border-radius: 10px; padding: 20px 8px; box-shadow: 0 3px 12px rgba(23, 43, 77, 0.05); }
-        .ab-skills span { color: var(--navy); font-size: 13px; font-weight: 600; text-align: center; }
-        .ab-cta { text-align: center; }
-        .ab-cta p { color: var(--muted); margin-bottom: 20px; }
-        @media (max-width: 700px) {
-            .ab-skills { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-            .ab-hero h1 { font-size: 34px; }
-            .ab-bio { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 24px; }
-            .ab-values { grid-template-columns: minmax(0, 1fr); }
-        }
-    </style>
 </head>
 
-<body>
+<body class="about-page">
+
+    <!-- Background Effects -->
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <a href="index.html" class="logo">HT.</a>
+
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <a href="contact.html" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
+
         </nav>
     </header>
 
     <main>
 
-        <section class="ab-hero">
-            <h1>Huyen Trinh Tran</h1>
-            <p>Website &amp; Software Developer</p>
-        </section>
+        <!-- Page Hero -->
+        <section class="about-hero">
 
-        <section class="ab-section ab-bio">
-            <!-- Add your photo as images/profile.jpg -->
-            <div class="ab-photo">HT<img src="images/profile.jpg" alt="Huyen Trinh Tran" onerror="this.remove()"></div>
-            <div>
-                <h2>Personal Bio</h2>
+            <div class="about-hero-content">
 
-                <p>
-                    I am an aspiring IT professional with a strong interest in
-                    web development and application programming. I enjoy creating
-                    functional, responsive, and user-friendly applications while
-                    turning ideas into practical digital solutions.
-                </p>
+                <div class="about-eyebrow">
+                    <span></span>
+                    GET TO KNOW ME
+                </div>
+
+                <h1>
+                    More than just
+                    <span>code<span class="about-period">.</span></span>
+                </h1>
 
                 <p>
-                    I am currently pursuing an Advanced Diploma in Computer
-                    Programming and Analysis at Niagara College, where I have
-                    developed a foundation in programming, database management,
-                    and data analysis. Through academic projects, I have
-                    gained hands-on experience building web applications,
-                    developing user interfaces, and managing
-                    application data. One of my projects involved developing an
-                    API-based application that collects and displays information
-                    about Vietnamese cuisine. I have also earned the Google Data
-                    Analytics Professional Certificate, which has strengthened
-                    my analytical thinking and problem-solving skills.
+                    A little introduction to who I am, what I do,
+                    and what drives me to build meaningful digital solutions.
                 </p>
 
-                <p>
-                    Outside of academics and work, I enjoy spending quality time
-                    with my family and reading. These activities help me relax,
-                    explore new perspectives, and maintain a healthy balance
-                    between my personal and professional life.
-                </p>
             </div>
         </section>
 
-        <div class="ab-band">
-            <section class="ab-section ab-values">
-                <div>
-                    <h3>Build with Purpose</h3>
-                    <p>Applications that solve real, everyday problems.</p>
-                </div>
-                <div>
-                    <h3>Keep It User-Friendly</h3>
-                    <p>Clear interfaces that are easy to use.</p>
-                </div>
-                <div>
-                    <h3>Grow Together</h3>
-                    <p>Open collaboration and continuous learning.</p>
-                </div>
-            </section>
-        </div>
+        <!-- Personal Introduction -->
+        <section class="about-profile section-container">
 
-        <section class="ab-section">
-            <h2 class="ab-title">Skills &amp; Tools</h2>
-            <ul class="ab-skills">
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/csharp/csharp-original.svg" alt="" width="52" height="52"><span>C#</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="52" height="52"><span>.NET</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" alt="" width="52" height="52"><span>Java</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="" width="52" height="52"><span>JavaScript</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" alt="" width="52" height="52"><span>HTML5</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="" width="52" height="52"><span>Python</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="52" height="52"><span>SQL Server</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/powerbi.svg" alt="" width="52" height="52"><span>Power BI</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="" width="52" height="52"><span>Azure</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/github/github-original.svg" alt="" width="52" height="52"><span>GitHub</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/androidstudio/androidstudio-original.svg" alt="" width="52" height="52"><span>Android Studio</span></li>
-                <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/eclipse/eclipse-original.svg" alt="" width="52" height="52"><span>Eclipse</span></li>
-            </ul>
+            <div class="section-heading">
+                <span class="section-number">01 / INTRODUCTION</span>
+                <h2>Behind the <span>developer.</span></h2>
+            </div>
+
+            <div class="profile-layout">
+
+                <!-- Profile Image -->
+                <div class="about-image-wrapper">
+
+                    <div class="about-image-glow"></div>
+
+                    <div class="about-image">
+                        <img
+                            src="images/profile.jpg"
+                            alt="Portrait of Huyen Trinh Tran"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('image-fallback');"
+                        >
+
+                        <span class="image-initials">HT<span>.</span></span>
+                    </div>
+
+                    <div class="image-caption">
+                        <span>PROFILE</span>
+                        <span>DEVELOPER</span>
+                    </div>
+
+                </div>
+
+                <!-- Biography -->
+                <div class="about-biography">
+
+                    <span class="bio-label">HELLO, I'M HUYEN TRINH</span>
+
+                    <h3>
+                        I enjoy turning ideas into
+                        <span>practical applications.</span>
+                    </h3>
+
+                    <p>
+                        I am an aspiring IT professional with a strong interest
+                        in web development and application programming. I enjoy
+                        creating functional, responsive, and user-friendly
+                        applications while turning ideas into practical
+                        digital solutions.
+                    </p>
+
+                    <p>
+                        I am currently pursuing an Advanced Diploma in Computer
+                        Programming and Analysis at Niagara College. Throughout
+                        my studies, I have developed a foundation in programming,
+                        database management, and data analysis.
+                    </p>
+
+                    <p>
+                        Through academic projects, I have gained hands-on
+                        experience building web applications, developing user
+                        interfaces, and managing application data. My projects
+                        include an API-based application that collects and
+                        displays information about Vietnamese cuisine.
+                    </p>
+
+                    <p>
+                        I have also earned the Google Data Analytics
+                        Professional Certificate, strengthening my analytical
+                        thinking and problem-solving skills.
+                    </p>
+
+                    <div class="bio-interests">
+
+                        <div>
+                            <span class="interest-number">01</span>
+                            <span>Web Development</span>
+                        </div>
+
+                        <div>
+                            <span class="interest-number">02</span>
+                            <span>Software Applications</span>
+                        </div>
+
+                        <div>
+                            <span class="interest-number">03</span>
+                            <span>Database Development</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <div class="ab-band">
-            <section class="ab-section ab-cta">
-                <h2>Ready to collaborate?</h2>
-                <p>Take a look at what I have built.</p>
-                <a href="projects.html" class="btn">View Projects</a>
-                <a href="contact.html" class="btn btn-outline">Contact Me</a>
-            </section>
-        </div>
+        <!-- Personal Values -->
+        <section class="about-values-section">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-number">02 / MY APPROACH</span>
+                    <h2>What drives <span>my work.</span></h2>
+                </div>
+
+                <div class="values-grid">
+
+                    <article class="value-card">
+                        <span class="value-index">01</span>
+
+                        <div class="value-icon">&lt;/&gt;</div>
+
+                        <h3>Build with Purpose</h3>
+
+                        <p>
+                            I enjoy developing applications that address
+                            practical needs and solve everyday problems.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-index">02</span>
+
+                        <div class="value-icon">◇</div>
+
+                        <h3>User-Focused Thinking</h3>
+
+                        <p>
+                            I value clear interfaces, intuitive workflows,
+                            and applications that are easy to use.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-index">03</span>
+
+                        <div class="value-icon">↗</div>
+
+                        <h3>Continuous Growth</h3>
+
+                        <p>
+                            I believe in learning continuously, exploring
+                            new technologies, and improving through experience.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="about-skills-section section-container">
+
+            <div class="section-heading">
+                <span class="section-number">03 / TECHNICAL SKILLS</span>
+                <h2>Tools of my <span>trade.</span></h2>
+
+                <p>
+                    Technologies and tools I have worked with through
+                    coursework and personal projects.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/csharp/csharp-original.svg" alt="C#">
+                    <span>C#</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt=".NET">
+                    <span>.NET</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" alt="Java">
+                    <span>Java</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" alt="HTML5">
+                    <span>HTML5</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python">
+                    <span>Python</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server">
+                    <span>SQL Server</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/powerbi.svg" alt="Power BI">
+                    <span>Power BI</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Azure">
+                    <span>Azure</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/github/github-original.svg" alt="GitHub">
+                    <span>GitHub</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/androidstudio/androidstudio-original.svg" alt="Android Studio">
+                    <span>Android Studio</span>
+                </div>
+
+                <div class="skill-card">
+                    <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/eclipse/eclipse-original.svg" alt="Eclipse">
+                    <span>Eclipse</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Personal Interests -->
+        <section class="about-personal-section">
+
+            <div class="section-container personal-layout">
+
+                <div>
+                    <span class="section-number">04 / BEYOND TECHNOLOGY</span>
+                    <h2>Life outside <span>the screen.</span></h2>
+                </div>
+
+                <p>
+                    Outside of academics and work, I enjoy spending quality
+                    time with my family and reading. These activities help
+                    me relax, explore new perspectives, and maintain a
+                    healthy balance between my personal and professional life.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="about-cta-section section-container">
+
+            <div class="about-cta">
+
+                <span class="section-number">05 / WHAT'S NEXT?</span>
+
+                <h2>
+                    Let's build something
+                    <span>meaningful.</span>
+                </h2>
+
+                <p>
+                    Explore my projects or get in touch.
+                    I'd love to connect and share ideas.
+                </p>
+
+                <div class="about-cta-buttons">
+
+                    <a href="projects.html" class="btn btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="contact.html" class="btn btn-secondary">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
 

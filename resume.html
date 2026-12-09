@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,33 +9,21 @@
     <title>Resume | Huyen Trinh Tran</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <style>
-        .resume-download { margin-top: 20px; }
-        .page-banner .resume-download:hover { color: var(--white); }
-        .rs { max-width: var(--container); margin: auto; padding: var(--section-space) 30px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; align-items: start; }
-        .rs .resume-block { background: var(--white); border-radius: 10px; padding: 26px; margin-bottom: 20px; border-bottom: 0; box-shadow: 0 3px 12px rgba(23, 43, 77, 0.05); }
-        .rs .resume-block:last-child, .rs .resume-item:last-child { margin-bottom: 0; }
-        .rs .resume-block h2 { font-size: 21px; }
-        .rs-main .resume-item { border-left: 2px solid var(--border); padding-left: 18px; position: relative; }
-        .rs-main .resume-item::before { content: ""; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--blue); }
-        .rs-side .resume-block { background: var(--light-blue); box-shadow: none; }
-        .rs-side h3 { color: var(--navy); font-size: 14px; margin-bottom: 8px; }
-        .rs-side .skill-tags:last-child { margin-bottom: 0; }
-        .rs-side .skill-tags span { background: var(--white); }
-        .rs-side .resume-item-heading { display: block; }
-        @media (max-width: 800px) {
-            .rs { grid-template-columns: minmax(0, 1fr); padding: 35px 20px; gap: 20px; }
-            .rs .resume-block { padding: 20px; }
-        }
-    </style>
 </head>
 
-<body>
+<body class="pontello-page">
+
+    <!-- Ambient Background -->
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <a href="index.html" class="logo">HT.</a>
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -43,239 +32,380 @@
                 <li><a href="resume.html" class="active">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <a href="contact.html" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
         </nav>
     </header>
 
-    <main>
+    <main class="resume-page">
 
-        <!-- Page Banner -->
-        <section class="page-banner">
-            <h1>My Resume</h1>
-            <p>My education, experience, and technical background.</p>
+        <!-- Resume Hero -->
+        <section class="resume-hero">
+            <div class="resume-hero-content">
+                <p class="project-category">BACKGROUND · EXPERIENCE · SKILLS</p>
 
-            <a href="documents/HuyenTrinhTran_Resume.pdf"
-            class="btn resume-download"
-            download>
-                Download Resume (PDF)
-            </a>
+                <h1>My <span>Resume.</span></h1>
+
+                <p class="resume-hero-subtitle">
+                    My education, professional experience, technical skills,
+                    and selected software development projects.
+                </p>
+
+                <div class="resume-hero-actions">
+                    <a href="documents/HuyenTrinhTran_Resume.pdf"
+                       class="resume-primary-button"
+                       download>
+                        Download Resume <span>↓</span>
+                    </a>
+
+                    <a href="#resume-content" class="resume-secondary-button">
+                        Explore My Background
+                    </a>
+                </div>
+            </div>
+
+            <div class="resume-hero-decoration">
+                <div class="resume-document">
+                    <div class="document-top">
+                        <span>HT.</span>
+                        <span>2026</span>
+                    </div>
+
+                    <div class="document-line document-line-long"></div>
+                    <div class="document-line document-line-short"></div>
+
+                    <div class="document-divider"></div>
+
+                    <div class="document-heading"></div>
+                    <div class="document-line"></div>
+                    <div class="document-line"></div>
+                    <div class="document-line document-line-short"></div>
+
+                    <div class="document-heading document-heading-second"></div>
+                    <div class="document-line"></div>
+                    <div class="document-line document-line-short"></div>
+
+                    <div class="document-bottom">
+                        <span>SOFTWARE DEVELOPER</span>
+                        <span>01 / 01</span>
+                    </div>
+                </div>
+
+                <div class="resume-decoration-glow"></div>
+            </div>
         </section>
 
         <!-- Resume Content -->
-        <div class="rs">
+        <div class="resume-layout" id="resume-content">
 
-            <div class="rs-main">
-                    <div class="resume-block">
+            <!-- Main Column -->
+            <div class="resume-main">
 
-                <p class="section-label">PROFILE</p>
-
-                <h2>Professional Summary</h2>
-
-                <p>
-                    Software developer with hands-on experience in developing web and application solutions using C#, .NET, ASP.NET MVC, Blazor WebAssembly, and SQL. Skilled in building RESTful APIs, designing relational databases, and deploying web applications. Strong problem-solving and troubleshooting abilities, with experience translating requirements into functional software solutions. Holds a Google Data Analytics Professional Certificate, bringing additional analytical and data-driven thinking to software development.                </p>
-
-            </div>
-
-                    <div class="resume-block">
-
-                <p class="section-label">WORK EXPERIENCE</p>
-
-                <h2>Professional Experience</h2>
-
-                <div class="resume-item">
-
-                    <div class="resume-item-heading">
-                        <h3>IT Support</h3>
-                        <span>May 2026 – Present</span>
+                <!-- Professional Summary -->
+                <section class="resume-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">01</span>
+                        <div>
+                            <p class="resume-section-label">INTRODUCTION</p>
+                            <h2>Professional Summary</h2>
+                        </div>
                     </div>
 
-                    <p class="resume-highlight">
-                        Niagara College
+                    <p class="resume-summary">
+                        Software developer with hands-on experience in developing
+                        web and application solutions using C#, .NET, ASP.NET MVC,
+                        Blazor WebAssembly, and SQL. Skilled in building RESTful APIs,
+                        designing relational databases, and deploying web applications.
+                        Strong problem-solving and troubleshooting abilities, with
+                        experience translating requirements into functional software
+                        solutions. Holds a Google Data Analytics Professional
+                        Certificate, bringing additional analytical and data-driven
+                        thinking to software development.
                     </p>
+                </section>
 
-                    <ul>
-                        <li>
-                            Troubleshot hardware, software, account,
-                            and connectivity issues.
-                        </li>
-
-                        <li>
-                            Resolved classroom audiovisual equipment issues.
-                        </li>
-
-                        <li>
-                            Tested AI chatbot tools and updated Multi-Factor
-                            Authentication procedures.
-                        </li>
-
-                        <li>
-                            Documented technical problems and resolutions
-                            in the IT ticketing system.
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="resume-item">
-
-                    <div class="resume-item-heading">
-                        <h3>Server</h3>
-                        <span>Aug 2024 – Aug 2026</span>
+                <!-- Work Experience -->
+                <section class="resume-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">02</span>
+                        <div>
+                            <p class="resume-section-label">CAREER HISTORY</p>
+                            <h2>Professional Experience</h2>
+                        </div>
                     </div>
 
-                    <p class="resume-highlight">
-                        Pho My Tan Ky – Niagara Falls, Ontario
-                    </p>
+                    <div class="resume-timeline">
 
-                </div>
+                        <article class="resume-timeline-item">
+                            <div class="resume-timeline-dot"></div>
+
+                            <div class="resume-item-top">
+                                <div>
+                                    <h3>IT Support</h3>
+                                    <p class="resume-company">Niagara College</p>
+                                </div>
+
+                                <span class="resume-date">May 2026 – Present</span>
+                            </div>
+
+                            <ul class="resume-description-list">
+                                <li>
+                                    Troubleshot hardware, software, account,
+                                    and connectivity issues.
+                                </li>
+                                <li>
+                                    Resolved classroom audiovisual equipment issues.
+                                </li>
+                                <li>
+                                    Tested AI chatbot tools and updated
+                                    Multi-Factor Authentication procedures.
+                                </li>
+                                <li>
+                                    Documented technical problems and resolutions
+                                    in the IT ticketing system.
+                                </li>
+                            </ul>
+                        </article>
+
+                        <article class="resume-timeline-item">
+                            <div class="resume-timeline-dot"></div>
+
+                            <div class="resume-item-top">
+                                <div>
+                                    <h3>Server</h3>
+                                    <p class="resume-company">
+                                        Pho My Tan Ky · Niagara Falls, Ontario
+                                    </p>
+                                </div>
+
+                                <span class="resume-date">Aug 2024 – Aug 2026</span>
+                            </div>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section class="resume-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">03</span>
+                        <div>
+                            <p class="resume-section-label">SELECTED WORK</p>
+                            <h2>Projects</h2>
+                        </div>
+                    </div>
+
+                    <div class="resume-project-list">
+
+                        <article class="resume-project-item">
+                            <div class="resume-project-heading">
+                                <div>
+                                    <h3>Pontello</h3>
+                                    <p>Inventory and Order Management System</p>
+                                </div>
+
+                                <span class="resume-project-type">WEB APP</span>
+                            </div>
+
+                            <ul class="resume-description-list">
+                                <li>
+                                    Developed an inventory and order management
+                                    system using ASP.NET MVC, C#, and SQLite.
+                                </li>
+                                <li>
+                                    Designed a relational database schema and
+                                    applied object-oriented programming.
+                                </li>
+                                <li>
+                                    Collaborated with a team and client to translate
+                                    business requirements into technical features,
+                                    using GitHub for source code management.
+                                </li>
+                                <li>
+                                    Deployed the application to Microsoft Azure
+                                    App Service.
+                                </li>
+                            </ul>
+
+                            <a href="pontello.html" class="resume-project-link">
+                                View Project <span>↗</span>
+                            </a>
+                        </article>
+
+                        <div class="resume-card-divider"></div>
+
+                        <article class="resume-project-item">
+                            <div class="resume-project-heading">
+                                <div>
+                                    <h3>Vietnamese Food Explorer</h3>
+                                    <p>Web Application</p>
+                                </div>
+
+                                <span class="resume-project-type">WEB APP</span>
+                            </div>
+
+                            <ul class="resume-description-list">
+                                <li>
+                                    Developed a Blazor WebAssembly application
+                                    integrated with a .NET RESTful API to retrieve
+                                    and display Vietnamese food information and images.
+                                </li>
+                                <li>
+                                    Implemented CRUD operations and API endpoints
+                                    to support communication between the frontend,
+                                    backend, and database.
+                                </li>
+                                <li>
+                                    Applied database integration and data-handling
+                                    techniques to support application functionality.
+                                </li>
+                            </ul>
+
+                            <a href="vietnamese.html" class="resume-project-link">
+                                View Project <span>↗</span>
+                            </a>
+                        </article>
+
+                    </div>
+                </section>
 
             </div>
 
-                    <div class="resume-block">
+            <!-- Sidebar -->
+            <aside class="resume-sidebar">
 
-                <p class="section-label">SELECTED WORK</p>
+                <!-- Technical Skills -->
+                <section class="resume-card resume-sidebar-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">04</span>
+                        <div>
+                            <p class="resume-section-label">EXPERTISE</p>
+                            <h2>Technical Skills</h2>
+                        </div>
+                    </div>
 
-                <h2>Projects</h2>
-
-                <div class="resume-item">
-                    <h3>Pontello – Inventory and Order Management System</h3>
-
-                    <ul>
-                        <li>
-                            Developed an inventory and order management
-                            system using ASP.NET MVC, C#, and SQLite.
-                        </li>
-
-                        <li>
-                            Designed a relational database schema and
-                            applied object-oriented programming.
-                        </li>
-
-                        <li>
-                            Collaborated with a team and client to translate
-                            business requirements into technical features,
-                            using GitHub for source code management.
-                        </li>
-
-                        <li>
-                            Deployed the application to Microsoft Azure
-                            App Service.
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="resume-item">
-                    <h3>Vietnamese Food Explorer – Web Application</h3>
-
-                    <ul>
-                        <li>
-                            Developed a Blazor WebAssembly application
-                            integrated with a .NET RESTful API to retrieve
-                            and display Vietnamese food information and images.
-                        </li>
-
-                        <li>
-                            Implemented CRUD operations and API endpoints
-                            to support communication between the frontend,
-                            backend, and database.
-                        </li>
-
-                        <li>
-                            Applied database integration and data-handling
-                            techniques to support application functionality.
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-            </div>
-
-            <aside class="rs-side">
-
-                <div class="resume-block">
-                    <h2>Technical Skills</h2>
+                    <div class="resume-skill-group">
                         <h3>Programming</h3>
-                        <div class="skill-tags">
+                        <div class="resume-skill-tags">
                             <span>C#</span>
                             <span>Java</span>
                             <span>Python</span>
-                            <span>Object-Oriented Programming</span>
+                            <span>OOP</span>
                             <span>Debugging & Testing</span>
                         </div>
+                    </div>
+
+                    <div class="resume-skill-group">
                         <h3>Web Development</h3>
-                        <div class="skill-tags">
+                        <div class="resume-skill-tags">
                             <span>ASP.NET MVC</span>
                             <span>Blazor WebAssembly</span>
                             <span>.NET</span>
                             <span>RESTful APIs</span>
                         </div>
+                    </div>
+
+                    <div class="resume-skill-group">
                         <h3>Database</h3>
-                        <div class="skill-tags">
+                        <div class="resume-skill-tags">
                             <span>SQL Server</span>
                             <span>SQLite</span>
                             <span>Relational Database Design</span>
-                            <span>Data Warehouse (Star Schema)</span>
+                            <span>Data Warehouse</span>
+                            <span>Star Schema</span>
                             <span>SQL Queries</span>
                         </div>
+                    </div>
+
+                    <div class="resume-skill-group">
                         <h3>Tools & Platforms</h3>
-                        <div class="skill-tags">
+                        <div class="resume-skill-tags">
                             <span>GitHub</span>
-                            <span>Microsoft Azure App Service</span>
+                            <span>Microsoft Azure</span>
                         </div>
-                </div>
+                    </div>
+                </section>
 
-                    <div class="resume-block">
+                <!-- Education -->
+                <section class="resume-card resume-sidebar-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">05</span>
+                        <div>
+                            <p class="resume-section-label">ACADEMIC BACKGROUND</p>
+                            <h2>Education</h2>
+                        </div>
+                    </div>
 
-                <p class="section-label">EDUCATION</p>
+                    <div class="resume-sidebar-item">
+                        <span class="resume-date">Sep 2024 – Present</span>
 
-                <h2>Education</h2>
-
-                <div class="resume-item">
-
-                    <div class="resume-item-heading">
                         <h3>Niagara College</h3>
-                        <span>Sep 2024 – Present</span>
+
+                        <p class="resume-highlight">
+                            Advanced Diploma
+                        </p>
+
+                        <p>
+                            Computer Programming & Analysis
+                        </p>
+
+                        <p class="resume-location">
+                            Welland, Ontario, Canada
+                        </p>
+
+                        <div class="resume-expected">
+                            <span class="resume-status-dot"></span>
+                            Expected graduation: December 2026
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section class="resume-card resume-sidebar-card">
+                    <div class="resume-section-heading">
+                        <span class="resume-section-number">06</span>
+                        <div>
+                            <p class="resume-section-label">ACHIEVEMENTS</p>
+                            <h2>Certifications</h2>
+                        </div>
                     </div>
 
-                    <p class="resume-highlight">
-                        Advanced Diploma – Computer Programming & Analysis
-                    </p>
+                    <div class="resume-sidebar-item">
+                        <span class="resume-date">Sep 2026</span>
 
-                    <p>
-                        Welland, Ontario, Canada<br>
-                        Expected graduation: December 2026
-                    </p>
-
-                </div>
-
-            </div>
-
-                    <div class="resume-block">
-
-                <p class="section-label">CERTIFICATIONS</p>
-
-                <h2>Certifications</h2>
-
-                <div class="resume-item">
-
-                    <div class="resume-item-heading">
                         <h3>Google Data Analytics Professional Certificate</h3>
-                        <span>Sep 2026</span>
+
+                        <p class="resume-company">
+                            Google · Coursera
+                        </p>
                     </div>
-
-                    <p class="resume-highlight">
-                        Google / Coursera
-                    </p>
-
-                </div>
-
-            </div>
+                </section>
 
             </aside>
 
         </div>
 
+        <!-- Closing -->
+        <section class="resume-closing">
+            <p class="resume-section-label">LET'S CONNECT</p>
+
+            <h2>Interested in working <span>together?</span></h2>
+
+            <p>
+                I'm open to opportunities where I can contribute my technical
+                skills, continue learning, and grow as a software developer.
+            </p>
+
+            <a href="contact.html" class="resume-primary-button">
+                Get in Touch <span>↗</span>
+            </a>
+        </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
         <p>&copy; 2026 Huyen Trinh Tran. All rights reserved.</p>
     </footer>

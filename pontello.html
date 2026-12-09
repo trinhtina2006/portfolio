@@ -9,82 +9,20 @@
     <title>Pontello Import | Huyen Trinh Tran</title>
 
     <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        /* Project Page */
-        .pt { max-width: var(--container); margin: auto; padding: 42px 30px var(--section-space); }
-        .pt-intro { margin-bottom: 30px; }
-        .pt-intro h1 { color: var(--navy); font-size: 42px; line-height: 1.2; margin: 0 0 10px; }
-        .pt-intro > p:last-child { color: var(--muted); font-size: 16px; }
-        .pt-intro .back-link { display: table; margin-bottom: 25px; }
-        .project-category { color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: 1.8px; margin-bottom: 10px; }
-        .pt-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-        .pt-badges span { display: inline-block; padding: 7px 13px; border-radius: 20px; background: var(--light-blue); color: var(--navy); font-size: 12px; font-weight: 600; }
-
-        /* Project Gallery */
-        .pt-gallery { background: var(--white); border-radius: 12px; padding: 16px; box-shadow: 0 8px 25px rgba(23, 43, 77, 0.07); }
-        .pt-stage { position: relative; background: var(--light-blue); border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9; }
-        .pt-stage img { width: 100%; height: 100%; object-fit: contain; display: block; }
-        .pt-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--navy); color: var(--white); font-size: 24px; cursor: pointer; transition: background-color 0.3s; }
-        .pt-nav:hover { background: var(--blue); }
-        .pt-prev { left: 12px; }
-        .pt-next { right: 12px; }
-        .pt-count { text-align: right; margin: 10px 0; font-size: 12px; font-weight: 600; color: var(--muted); }
-        .pt-thumbs { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
-        .pt-thumbs button { padding: 0; border: 2px solid var(--border); border-radius: 6px; overflow: hidden; background: var(--light-blue); cursor: pointer; aspect-ratio: 16 / 10; opacity: 0.65; transition: 0.3s; }
-        .pt-thumbs button:hover { opacity: 1; }
-        .pt-thumbs button[aria-current="true"] { border-color: var(--blue); opacity: 1; }
-        .pt-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
-
-        /* Main Content */
-        .pt-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; margin-top: 30px; align-items: start; }
-        .pt-main { background: var(--white); border-radius: 10px; padding: 30px; box-shadow: 0 3px 12px rgba(23, 43, 77, 0.05); }
-        .pt-main section + section { margin-top: 28px; padding-top: 26px; border-top: 1px solid var(--border); }
-        .pt-main h2 { color: var(--navy); font-size: 22px; margin-bottom: 13px; }
-        .pt-main h3 { color: var(--navy); font-size: 17px; margin: 18px 0 8px; }
-        .pt-main p, .pt-main li { color: var(--muted); font-size: 15px; line-height: 1.8; }
-        .pt-main p + p { margin-top: 12px; }
-        .pt-main ul { padding-left: 21px; }
-        .pt-main li { margin-bottom: 8px; }
-        .pt-main strong { color: var(--navy); }
-        .pt-role { padding: 18px; margin-top: 15px; background: var(--light-blue); border-radius: 8px; border-left: 4px solid var(--blue); }
-        .pt-role h3 { margin-top: 0; }
-        .pt-role p { margin-bottom: 0; }
-
-        /* Sidebar */
-        .pt-side { align-self: start; position: sticky; top: 84px; background: var(--light-blue); border-left: 4px solid var(--blue); border-radius: 10px; padding: var(--card-padding); }
-        .pt-side h3 { color: var(--navy); font-size: 16px; margin-bottom: 10px; }
-        .pt-side p { color: #52647C; font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
-        .pt-side p:last-child { margin-bottom: 0; }
-        .pt-side .skill-tags { margin-bottom: 22px; }
-        .pt-side .skill-tags span { background: var(--white); }
-        .pt-side .side-divider { border: 0; border-top: 1px solid var(--border); margin: 20px 0; }
-
-        /* Responsive */
-        @media (max-width: 800px) {
-            .pt { padding: 35px 20px 40px; }
-            .pt-intro h1 { font-size: 32px; }
-            .pt-body { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-            .pt-main { padding: 22px; }
-            .pt-side { position: static; }
-            .pt-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-            .pt-gallery { padding: 10px; }
-        }
-
-        @media (max-width: 480px) {
-            .pt-intro h1 { font-size: 28px; }
-            .pt-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-            .pt-nav { width: 34px; height: 34px; font-size: 20px; }
-        }
-    </style>
 </head>
 
-<body>
+<body class="pontello-page">
+
+    <div class="ambient-background">
+        <div class="ambient-grid"></div>
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
 
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <a href="index.html" class="logo">HT.</a>
+            <a href="index.html" class="logo">HT<span>.</span></a>
 
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -93,6 +31,8 @@
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <a href="contact.html" class="nav-contact">Let's Talk <span>↗</span></a>
         </nav>
     </header>
 
@@ -102,18 +42,16 @@
         <section class="pt-intro">
 
             <a href="projects.html" class="back-link">
-                ← Back to Projects
+                <span>←</span> Back to Projects
             </a>
 
-            <p class="project-category">
-                GROUP PROJECT · WEB APPLICATION
-            </p>
+            <p class="project-category">GROUP PROJECT · WEB APPLICATION</p>
 
-            <h1>Pontello Import</h1>
+            <h1>Pontello <span>Import.</span></h1>
 
-            <p>
+            <p class="pt-subtitle">
                 Inventory and Order Management System
-                | ASP.NET MVC & .NET 9
+                <span>·</span> ASP.NET MVC & .NET 9
             </p>
 
             <div class="pt-badges">
@@ -124,18 +62,36 @@
 
         </section>
 
-        <!-- Project Screenshot Gallery -->
+        <!-- Project Gallery -->
         <section class="pt-gallery" aria-label="Pontello project screenshots">
 
             <figure class="pt-stage">
-                <img id="pt-main-image" src="images/Pontello.png" alt="Pontello Import main page">
-                <button type="button" class="pt-nav pt-prev" aria-label="Previous screenshot">‹</button>
-                <button type="button" class="pt-nav pt-next" aria-label="Next screenshot">›</button>
+                <img
+                    id="pt-main-image"
+                    src="images/Pontello.png"
+                    alt="Pontello Import main page"
+                >
+
+                <button
+                    type="button"
+                    class="pt-nav pt-prev"
+                    aria-label="Previous screenshot"
+                >‹</button>
+
+                <button
+                    type="button"
+                    class="pt-nav pt-next"
+                    aria-label="Next screenshot"
+                >›</button>
             </figure>
 
-            <p class="pt-count" id="pt-count">1 / 7</p>
+            <div class="pt-gallery-footer">
+                <p class="pt-count" id="pt-count">01 / 07</p>
+                <p class="pt-gallery-label">PROJECT SCREENSHOTS</p>
+            </div>
 
             <div class="pt-thumbs">
+
                 <button type="button" aria-label="Show main page" aria-current="true">
                     <img src="images/Pontello.png" alt="Pontello Import main page">
                 </button>
@@ -160,7 +116,7 @@
                     <img src="images/Pontello_transaction.png" alt="Pontello transaction history">
                 </button>
 
-                <button type="button" aria-label="Show transaction history">
+                <button type="button" aria-label="Show data model">
                     <img src="images/Pontello_Model.png" alt="Pontello Data Model">
                 </button>
 
@@ -175,6 +131,7 @@
 
                 <!-- About -->
                 <section>
+                    <p class="pt-section-label">01 / OVERVIEW</p>
                     <h2>About the Project</h2>
 
                     <p>
@@ -195,6 +152,7 @@
 
                 <!-- My Role -->
                 <section>
+                    <p class="pt-section-label">02 / CONTRIBUTION</p>
                     <h2>My Role & Responsibilities</h2>
 
                     <p>
@@ -207,60 +165,59 @@
                     </p>
 
                     <div class="pt-role">
-                        <h3>01. Project Management</h3>
-
-                        <ul>
-                            <li>
-                                Helped organize project tasks and coordinate
-                                the team's development activities.
-                            </li>
-
-                            <li>
-                                Monitored project progress and helped keep
-                                team tasks aligned with project goals.
-                            </li>
-
-                            <li>
-                                Supported communication and collaboration
-                                among team members.
-                            </li>
-
-                            <li>
-                                Helped translate project requirements into
-                                development tasks and priorities.
-                            </li>
-                        </ul>
+                        <div class="pt-role-number">01</div>
+                        <div>
+                            <h3>Project Management</h3>
+                            <ul>
+                                <li>
+                                    Helped organize project tasks and coordinate
+                                    the team's development activities.
+                                </li>
+                                <li>
+                                    Monitored project progress and helped keep
+                                    team tasks aligned with project goals.
+                                </li>
+                                <li>
+                                    Supported communication and collaboration
+                                    among team members.
+                                </li>
+                                <li>
+                                    Helped translate project requirements into
+                                    development tasks and priorities.
+                                </li>
+                            </ul>
+                        </div>
                     </div>
 
                     <div class="pt-role">
-                        <h3>02. Back-End Software Development</h3>
-
-                        <ul>
-                            <li>
-                                Contributed to back-end development using
-                                C#, ASP.NET MVC, and .NET 9.
-                            </li>
-
-                            <li>
-                                Worked with the MVC architecture to organize
-                                application components.
-                            </li>
-
-                            <li>
-                                Worked with SQLite and relational database
-                                concepts to support application data management.
-                            </li>
-
-                            <li>
-                                Used GitHub for source code management
-                                and team collaboration.
-                            </li>
-                        </ul>
+                        <div class="pt-role-number">02</div>
+                        <div>
+                            <h3>Back-End Software Development</h3>
+                            <ul>
+                                <li>
+                                    Contributed to back-end development using
+                                    C#, ASP.NET MVC, and .NET 9.
+                                </li>
+                                <li>
+                                    Worked with the MVC architecture to organize
+                                    application components.
+                                </li>
+                                <li>
+                                    Worked with SQLite and relational database
+                                    concepts to support application data management.
+                                </li>
+                                <li>
+                                    Used GitHub for source code management
+                                    and team collaboration.
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </section>
 
                 <!-- Technical Overview -->
                 <section>
+                    <p class="pt-section-label">03 / TECHNOLOGY</p>
                     <h2>Technical Overview</h2>
 
                     <p>
@@ -271,41 +228,19 @@
                         data storage.
                     </p>
 
-                    <ul>
-                        <li>
-                            <strong>Programming Language:</strong>
-                            C#
-                        </li>
-
-                        <li>
-                            <strong>Framework:</strong>
-                            ASP.NET MVC and .NET 9
-                        </li>
-
-                        <li>
-                            <strong>Architecture:</strong>
-                            Model-View-Controller (MVC)
-                        </li>
-
-                        <li>
-                            <strong>Database:</strong>
-                            SQLite
-                        </li>
-
-                        <li>
-                            <strong>Version Control:</strong>
-                            GitHub
-                        </li>
-
-                        <li>
-                            <strong>Deployment:</strong>
-                            Microsoft Azure App Service
-                        </li>
-                    </ul>
+                    <div class="pt-tech-list">
+                        <div><span>Programming Language</span><strong>C#</strong></div>
+                        <div><span>Framework</span><strong>ASP.NET MVC · .NET 9</strong></div>
+                        <div><span>Architecture</span><strong>MVC</strong></div>
+                        <div><span>Database</span><strong>SQLite</strong></div>
+                        <div><span>Version Control</span><strong>GitHub</strong></div>
+                        <div><span>Deployment</span><strong>Azure App Service</strong></div>
+                    </div>
                 </section>
 
-                <!-- Challenges and Learning -->
+                <!-- Learning Outcomes -->
                 <section>
+                    <p class="pt-section-label">04 / EXPERIENCE</p>
                     <h2>Challenges & Learning Outcomes</h2>
 
                     <p>
@@ -332,56 +267,84 @@
 
             </div>
 
-            <!-- Project Information Sidebar -->
+            <!-- Sidebar -->
             <aside class="pt-side">
 
-                <h3>Project Information</h3>
-
-                <p>
-                    <strong>Project Type</strong><br>
-                    Group Project
-                </p>
-
-                <p>
-                    <strong>Project</strong><br>
-                    Inventory and Order Management System
-                </p>
-
-                <p>
-                    <strong>My Roles</strong><br>
-                    Project Management<br>
-                    Back-End Software Development
-                </p>
-
-                <hr class="side-divider">
-
-                <h3>Technologies Used</h3>
-
-                <div class="skill-tags">
-                    <span>C#</span>
-                    <span>.NET 9</span>
-                    <span>ASP.NET MVC</span>
-                    <span>SQLite</span>
-                    <span>Relational Database</span>
-                    <span>GitHub</span>
-                    <span>Azure App Service</span>
+                <div class="pt-side-heading">
+                    <span class="pt-side-dot"></span>
+                    PROJECT DETAILS
                 </div>
 
-                <hr class="side-divider">
+                <div class="pt-side-group">
+                    <h3>Project Type</h3>
+                    <p>Group Project</p>
+                </div>
 
-                <h3>Key Areas</h3>
+                <div class="pt-side-group">
+                    <h3>Project</h3>
+                    <p>Inventory and Order Management System</p>
+                </div>
 
-                <p>
-                    Back-End Development<br>
-                    MVC Architecture<br>
-                    Database Integration<br>
-                    Project Coordination<br>
-                    Team Collaboration
-                </p>
+                <div class="pt-side-group">
+                    <h3>My Roles</h3>
+                    <p>
+                        Project Management<br>
+                        Back-End Software Development
+                    </p>
+                </div>
+
+                <div class="pt-side-divider"></div>
+
+                <div class="pt-side-group">
+                    <h3>Technologies Used</h3>
+
+                    <div class="skill-tags">
+                        <span>C#</span>
+                        <span>.NET 9</span>
+                        <span>ASP.NET MVC</span>
+                        <span>SQLite</span>
+                        <span>Relational Database</span>
+                        <span>GitHub</span>
+                        <span>Azure App Service</span>
+                    </div>
+                </div>
+
+                <div class="pt-side-divider"></div>
+
+                <div class="pt-side-group">
+                    <h3>Key Areas</h3>
+                    <p>
+                        Back-End Development<br>
+                        MVC Architecture<br>
+                        Database Integration<br>
+                        Project Coordination<br>
+                        Team Collaboration
+                    </p>
+                </div>
+
+                <a href="projects.html" class="pt-side-back">
+                    Explore Other Projects <span>↗</span>
+                </a>
 
             </aside>
 
         </div>
+
+        <!-- Closing CTA -->
+        <section class="pt-closing">
+            <p class="pt-section-label">WHAT'S NEXT?</p>
+            <h2>Interested in what I can build next?</h2>
+            <p>Explore more projects or get in touch to discuss opportunities.</p>
+
+            <div class="pt-closing-actions">
+                <a href="projects.html" class="pt-button-primary">
+                    More Projects <span>↗</span>
+                </a>
+                <a href="contact.html" class="pt-button-secondary">
+                    Contact Me
+                </a>
+            </div>
+        </section>
 
     </main>
 
@@ -391,6 +354,7 @@
     </footer>
 
     <script src="js/script.js"></script>
+
     <!-- Gallery Functionality -->
     <script>
         (function () {
@@ -414,7 +378,9 @@
                 image.alt = thumbImage.alt;
 
                 count.textContent =
-                    (current + 1) + " / " + thumbs.length;
+                    String(current + 1).padStart(2, "0") +
+                    " / " +
+                    String(thumbs.length).padStart(2, "0");
 
                 thumbs.forEach((thumb, i) => {
                     thumb.setAttribute(
