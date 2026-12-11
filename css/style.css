@@ -1864,3 +1864,8 @@ ul { list-style: none; }
 
 /* Sửa khoảng trống đầu trang Projects */
 .projects-page .projects-hero { padding-top: 40px; }
+
+/* Tools of My Trade Subtitle */
+.tools-section > p {
+    white-space: nowrap;
+}
