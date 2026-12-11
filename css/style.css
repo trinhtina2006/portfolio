@@ -1869,3 +1869,9 @@ ul { list-style: none; }
 .tools-section > p {
     white-space: nowrap;
 }
+
+/* Keep Tools of My Trade description on one line */
+.about-skills-section .section-heading p {
+    white-space: nowrap;
+    max-width: none;
+}
