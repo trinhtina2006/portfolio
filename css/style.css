@@ -352,7 +352,7 @@ ul { list-style: none; }
 .contact-closing {
     position: relative;
     overflow: hidden;
-    padding: 52px 28px;
+    padding: 50px 10px;
     text-align: center;
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
@@ -388,7 +388,7 @@ ul { list-style: none; }
 .powerbi-cta > p:not(.section-eyebrow),
 .resume-closing > p:not(.resume-section-label),
 .contact-closing > p:not(.contact-section-label) {
-    max-width: 540px;
+    max-width: 100%;
     margin: 17px auto 28px;
     color: var(--muted);
     font-size: 14px;
@@ -1456,7 +1456,7 @@ ul { list-style: none; }
 .contact-card-description { margin-bottom: 22px; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .contact-card-action { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; color: var(--purple); font-size: 11px; font-weight: 600; }
 
-.contact-closing { max-width: 850px; margin: 90px auto 0; padding: 55px 30px; border-radius: 16px; }
+.contact-closing { width: 100%; max-width: none; margin: 90px auto 0; padding: 55px 30px; border-radius: 16px; }
 .contact-closing-decoration {
     position: absolute;
     top: -35px;
@@ -1765,3 +1765,102 @@ ul { list-style: none; }
     }
 }
 
+/* About page CTA spacing */
+.about-cta-buttons {
+    margin-top: 30px;
+}
+
+/* Projects page layout refinements */
+.projects-page .projects-hero {
+    min-height: auto;
+    padding-top: 110px;
+    padding-bottom: 32px;
+}
+
+.projects-page .projects-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.projects-page .project-card-content {
+    padding: 20px;
+}
+
+.projects-page .projects-closing {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.projects-page .projects-closing-content {
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+/* =========================================
+   14. TYPOGRAPHY REFINEMENTS
+   Slightly smaller text across the site
+========================================= */
+
+.image-caption, .overview-label, .project-card-meta,
+.food-hero-number span, .food-sidebar-note span,
+.resume-project-type, .contact-card-label { font-size: 10px; }
+
+.interest-number, .project-technologies span, .meta-label,
+.resume-section-label, .contact-section-label, .resume-date,
+.resume-skill-tags span, .resume-expected,
+.home-page .hero-index, .scroll-indicator { font-size: 11px; }
+
+.section-number, .section-label, .project-category, .pt-section-label,
+.section-eyebrow, .food-card-label, .about-eyebrow, .projects-eyebrow,
+.food-eyebrow, .bio-label, .skill-tags span, .pt-badges span,
+.tech-stack span, .food-skill-tags span, .food-tech-preview span,
+.panel-footer, .bio-interests > div > span:last-child, .value-index,
+.project-card-number, .pt-side-heading, .pt-side-group h3,
+.pt-gallery-label, .gallery-hint, .food-gallery-hint,
+.resume-section-number, .resume-project-heading p, .resume-project-link,
+.resume-sidebar-item > p, .contact-availability,
+.contact-card-action { font-size: 12px; }
+
+.footer p, .availability, .profile-info p, .profile-details p,
+.skill-card span, .project-explore, .pt-count, .food-count,
+.powerbi-page .section-heading > p, .food-section-heading > p,
+.highlight-item p, .food-feature p, .pt-role-number,
+.food-feature-number, .sidebar-list li, .food-sidebar-text,
+.food-sidebar-note p, .pt-side-back, .food-project-button,
+.resume-company, .resume-description-list, .resume-skill-group h3,
+.contact-card-description, .contact-home-link { font-size: 13px; }
+
+.nav-links a, .nav-contact, .btn, .pt-button-primary,
+.pt-button-secondary, .powerbi-cta-button, .resume-primary-button,
+.resume-secondary-button, .value-card p, .project-card-content > p,
+.projects-section-heading > p, .back-link, .powerbi-back,
+.food-back-link, .detail-card p:not(.section-eyebrow),
+.food-info-card > p:not(.food-card-label), .pt-side-group p,
+.pt-tech-list span, .pt-tech-list strong, .sidebar-back,
+.resume-summary, .contact-intro > p:last-child { font-size: 14px; }
+
+.section-heading > p, .about-biography > p, .personal-layout > p,
+.about-cta > p, .projects-closing p,
+.pt-closing > p:not(.pt-section-label),
+.powerbi-cta > p:not(.section-eyebrow),
+.resume-closing > p:not(.resume-section-label),
+.contact-closing > p:not(.contact-section-label),
+.meta-value, .pt-main p, .pt-main li, .highlight-item h3,
+.food-feature h3, .contact-hero-description { font-size: 15px; }
+
+.about-hero-content > p, .projects-hero-content > p, .hero-description,
+.pt-subtitle, .powerbi-description, .food-subtitle,
+.resume-hero-subtitle { font-size: 16px; }
+
+.resume-item-top h3, .resume-project-heading h3,
+.resume-sidebar-item h3 { font-size: 16px; }
+.value-card h3 { font-size: 18px; }
+.resume-sidebar-card .resume-section-heading h2 { font-size: 19px; }
+.resume-section-heading h2 { font-size: 22px; }
+
+/* Menu trên điện thoại */
+@media (max-width: 700px) { .nav-links a { font-size: 13px; } }
+@media (max-width: 380px) { .nav-links a { font-size: 11px; } }
+
+/* Sửa khoảng trống đầu trang Projects */
+.projects-page .projects-hero { padding-top: 40px; }
